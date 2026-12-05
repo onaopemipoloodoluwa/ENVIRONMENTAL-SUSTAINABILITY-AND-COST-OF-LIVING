@@ -113,3 +113,11 @@ What this is telling us is that knowing a country's inflation tells you almost n
 
 ## CONCLUSION
   The 2023 dataset shows that CO₂ emissions do not necessarily translate into higher living costs, nor does increased farmland automatically mean forest loss. Overall, the findings highlight the complex relationships between environmental sustainability, economic conditions and resource management across countries.
+
+
+## ACKNOWLEDGEMENT
+This Project was completed collaboratively by Group 6 as part of FadaQa Tech Scholarship 2.0 Programme 
+
+## Contributors
+- [Salami Opemipo]()
+- 
