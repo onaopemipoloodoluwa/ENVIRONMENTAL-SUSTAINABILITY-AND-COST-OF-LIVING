@@ -130,9 +130,9 @@ This Project was completed collaboratively by Group 6 as part of FadaQa Tech Sch
 
 - [Salami Opemipo](https://github.com/onaopemipoloodoluwa)
 - [Richmond Aantwi](https://github.com/rantwi2?tab=repositories)
-- []()
-- []()
-- []()
+- [Umwiza Laurene Nancy ](https://github.com/Nancy-0012)
+- [Rosemin Daud](https://github.com/Rosemin2025)
+- [Rex Emman](https://github.com/rheksdanalyst)
 - []()
 - []()
 - []()
