@@ -121,7 +121,7 @@ This Project was completed collaboratively by Group 6 as part of FadaQa Tech Sch
 ## CONTRIBUTORS
 
 - [Salami Opemipo](https://github.com/onaopemipoloodoluwa)
-- []()
+- [Richmond Aantwi](https://github.com/rantwi2?tab=repositories)
 - []()
 - []()
 - []()
