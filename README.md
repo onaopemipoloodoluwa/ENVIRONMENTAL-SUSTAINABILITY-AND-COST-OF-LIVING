@@ -15,5 +15,5 @@ Our Aim is to get a data-driven insights to understand these disparities, identi
 ## INSIGHTS
 To understand these disparities and to identify pattern across the environmental sustainability and the cost of living in each country given in the dataset, we answered some important questions which cut across these aspects and they are;
 
-- Top 10 total CO2 emitters and their share of the reported total
+- China (29.6%) and the USA (15.0%) emit 44.6% of reported CO2 while the top 10 emit 69.7%.
   
