@@ -133,7 +133,7 @@ This Project was completed collaboratively by Group 6 as part of FadaQa Tech Sch
 - [Umwiza Laurene Nancy ](https://github.com/Nancy-0012)
 - [Rosemin Daud](https://github.com/Rosemin2025)
 - [Rex Emman](https://github.com/rheksdanalyst)
-- []()
+- [Victor Oluwayemisi Olaniyi](https://github.com/victoroluwayemisi)
 - []()
 - []()
 - []()
