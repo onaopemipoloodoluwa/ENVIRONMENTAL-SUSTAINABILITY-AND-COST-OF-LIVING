@@ -118,6 +118,15 @@ What this is telling us is that knowing a country's inflation tells you almost n
 ## ACKNOWLEDGEMENT
 This Project was completed collaboratively by Group 6 as part of FadaQa Tech Scholarship 2.0 Programme 
 
-## Contributors
-- [Salami Opemipo]()
-- 
+## CONTRIBUTORS
+
+- [Salami Opemipo](https://github.com/onaopemipoloodoluwa)
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
