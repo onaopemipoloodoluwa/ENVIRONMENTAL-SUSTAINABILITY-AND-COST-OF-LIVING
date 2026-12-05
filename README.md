@@ -14,7 +14,13 @@ Our Aim is to get a data-driven insights to understand these disparities, identi
 
 
 ## VISUALIZATION
-![]()
+![](Dashboard_1.png)
+
+
+![](Dashboard_2.png)
+
+
+![](Dashboard_3.png)
 
 
 ## INSIGHTS
